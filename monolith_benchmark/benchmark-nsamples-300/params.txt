@@ -1,0 +1,4 @@
+Parameters :
+n_var_max_atk=11
+n_var_max_random=10
+n_samples=300
